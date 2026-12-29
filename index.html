@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QR Code Generator</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header">
+    <h1><i class="fa-solid fa-qrcode"></i>QR Code Generator</h1></div>
+<p>Enter your text or URL and generate a QR code instantly!</p>
+ </div></header>
+
+<section class="main">
+<div class="card">
+    <h3>Enter Your Content</h3>
+    <input id="qrInput" type="url" placeholder="https://example.com">
+    <div class="options">
+<button onclick="setType('url')" class="type-btn"><i class="fa-solid fa-globe"></i> URL
+</button>
+<button onclick="setType('text')"class="type-btn"><i class="fa-solid fa-t"></i>Text
+</button>
+<button onclick="setType('wifi')"class="type-btn"><i class="fa-solid fa-wifi"></i> Wifi
+</button>
+<button onclick="setType('email')"class="type-btn"><i class="fa-regular fa-envelope"></i> Email
+</button>
+
+    </div>
+    <button onclick="generateQR()"class="qr-code">Generate QR Code
+</button>
+<br>
+<button onclick="clearQR()" class="clear-btn">Clear</button>
+<button onclick="downloadQR()"class="download-btn">Download</button></div>
+<div class="card2">
+<div class="qr-box">
+  <h3>Your QR Code</h3>
+  <div id="qrcode"></div>
+  <p id="qr-text">Enter your link and click on generate button</p>
+  <img id="qrImg">
+  </div>
+</div>
+</section>
+<footer>
+  <p id="fast"><b>Fast & Easy</b><br>Generate in seconds</p>
+  <p id="design"><i class="fa-solid fa-mobile-screen-button"></i> <b>Responsive Design</b><br>Works on all devices</p>
+  <p id="secure"><i class="fa-solid fa-shield-dog"></i> <b>Secure & Reliable</b><br>Your data stays safe</p>
+  <p id="download"><i class="fa-regular fa-star"></i> <b>Download Option</b><br>Save your QR code</p></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
